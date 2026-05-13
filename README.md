@@ -1,2 +1,2 @@
-# Raising-Bihar
+# Rising-Bihar
 To Practice GitHub
